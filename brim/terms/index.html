@@ -1,39 +1,23 @@
----
-layout: null
-# 본문은 _includes/brim/terms.html 에 있습니다 (앱 웹뷰용 /brim/app/terms/ 와 같은 원본).
----
 <!DOCTYPE html>
+<!-- hankimsoft.com 으로 옮김 — 이 주소는 같은 자리로 넘기기만 한다(앱 1.4.4부터 hankimsoft.com).
+     넘기면 안 되는 것(옛 앱이 쓰는 주소): /.well-known/* · /brim/get/* · /brim/app/* · /app-ads.txt -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>이용약관 - Brim (담은)</title>
-<meta name="description" content="담은(Brim) 이용약관. 앱 이용과 관련한 이용자와 개발자 간의 권리·의무 및 책임 사항입니다. Brim Terms of Service: the rights, obligations, and responsibilities between the user and the developer.">
-<link rel="canonical" href="https://hankimsoft.github.io/brim/terms/">
-<link rel="icon" href="/brim/assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css">
-<link rel="stylesheet" href="/assets/css/tokens.css">
-<link rel="stylesheet" href="/assets/doc.css">
-<script>/* 첫 페인트 전 언어 확정 — 기본 영어, 브라우저가 한국어면 한국어, 사용자 선택이 최우선 */
-(function(){var l=null;try{l=localStorage.getItem("brim-lang")}catch(e){}if(l!=="ko"&&l!=="en"){var a=navigator.languages||[navigator.language||""];l="en";for(var i=0;i<a.length;i++){var x=String(a[i]).toLowerCase();if(x.indexOf("ko")===0){l="ko";break}if(x.indexOf("en")===0){l="en";break}}}var d=document.documentElement;d.setAttribute("data-lang",l);d.lang=l;d.setAttribute("data-title-ko",document.title);d.setAttribute("data-title-en","Terms of Service - Brim");if(l==="en")document.title="Terms of Service - Brim"})();</script>
+<meta name="description" content="담은(Brim) 이용약관. Brim Terms of Service.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://hankimsoft.com/brim/terms/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이용약관 - Brim (담은)">
+<meta property="og:description" content="담은(Brim) 이용약관. Brim Terms of Service.">
+<meta property="og:url" content="https://hankimsoft.com/brim/terms/">
+<script>location.replace("https://hankimsoft.com/brim/terms/" + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=https://hankimsoft.com/brim/terms/">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F1F1EE;color:#16181A;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}a{color:inherit;font-weight:700}</style>
 </head>
-<body data-app="brim">
-<header class="top"><div class="in">
-  <a class="logo" href="/">hankimsoft</a>
-  <span class="crumb" aria-hidden="true">/</span>
-  <a class="me" href="/brim/"><img src="/brim/assets/icon.svg" alt=""><span class="l-ko">담은</span><span class="l-en">Brim</span></a>
-  <nav><a href="/brim/" class="opt"><span class="l-ko">소개</span><span class="l-en">About</span></a><a href="/brim/support/"><span class="l-ko">지원</span><span class="l-en">Support</span></a><a href="/brim/privacy/"><span class="l-ko">개인정보</span><span class="l-en">Privacy</span></a><a href="/brim/terms/" aria-current="page"><span class="l-ko">약관</span><span class="l-en">Terms</span></a></nav>
-</div></header>
-<main class="layout">
-<details class="toc" open><summary>목차</summary><ol></ol></details>
-<article class="sheet">
-{% include brim/terms.html %}
-</article>
-</main>
-<footer class="footer footer--slim"><div class="in">
-  <p class="footer__copy">© 2026 hankimsoft</p>
-  <nav class="footer__links" aria-label="바닥글"><a href="/brim/"><span class="l-ko">담은 소개</span><span class="l-en">About Brim</span></a><a href="/brim/support/"><span class="l-ko">지원</span><span class="l-en">Support</span></a><a href="/brim/privacy/"><span class="l-ko">개인정보 처리방침</span><span class="l-en">Privacy Policy</span></a><a href="/brim/terms/"><span class="l-ko">이용약관</span><span class="l-en">Terms of Service</span></a></nav>
-</div></footer>
-<script src="/assets/doc.js"></script>
+<body>
+<p>hankimsoft.com 으로 옮겼습니다 · Moved to <a href="https://hankimsoft.com/brim/terms/">hankimsoft.com/brim/terms/</a></p>
 </body>
 </html>
